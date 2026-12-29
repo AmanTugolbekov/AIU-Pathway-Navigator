@@ -1,0 +1,152 @@
+[
+  {
+    "id": "nau", "title": "Двойной диплом с North American University", "university": "North American University",
+    "country": "США", "city": "Хьюстон", "format": "2+2",
+    "summary": "Первые два года в AIU, последние два в Хьюстоне. На выходе два диплома.",
+    "fields": ["it", "management", "pedagogy"], "levels": ["college", "bachelor"], "min_year": null, "max_year": 2,
+    "min_gpa": 75, "min_english": 6.0, "min_credits": 120, "deadline": null,
+    "deadline_note": "Дата приёма не опубликована.",
+    "documents": ["Транскрипт AIU", "Аттестат с переводом на английский", "Сертификат IELTS или TOEFL", "Копия загранпаспорта"],
+    "assumed": ["min_gpa", "min_english", "min_credits"], "terms_published": true,
+    "note": "AIU пишет про «высокие академические показатели», но точного балла не называет.",
+    "source_url": "https://kaktus.media/doc/481173_polychi_dva_diploma_obychaias_v_mejdynarodnom_yniversitete_ala_too.html"
+  },
+  {
+    "id": "inha", "title": "2+2 с Inha University", "university": "Inha University",
+    "country": "Южная Корея", "city": "Инчхон", "format": "2+2",
+    "summary": "Два года в AIU и два учебных года в Южной Корее.",
+    "fields": ["it", "management", "economics"], "levels": ["college", "bachelor"], "min_year": null, "max_year": 2,
+    "min_gpa": 75, "min_english": 5.5, "min_credits": 120, "deadline": null,
+    "deadline_note": "Дата приёма не опубликована.",
+    "documents": ["Транскрипт AIU", "Сертификат английского", "Копия загранпаспорта", "Мотивационное письмо"],
+    "assumed": ["min_gpa", "min_english", "min_credits", "documents"], "terms_published": true, "note": null,
+    "source_url": "https://kaktus.media/doc/481173_polychi_dva_diploma_obychaias_v_mejdynarodnom_yniversitete_ala_too.html"
+  },
+  {
+    "id": "hof", "title": "Двойной диплом с Hof University", "university": "Hof University of Applied Sciences",
+    "country": "Германия", "city": "Хоф", "format": "2+2",
+    "summary": "Для информатики и вычислительной техники. Первый диплом по этой программе выпускница AIU получила в 2024 году.",
+    "fields": ["it"], "levels": ["college", "bachelor"], "min_year": null, "max_year": 2,
+    "min_gpa": 75, "min_english": 6.0, "min_credits": 120, "deadline": null,
+    "deadline_note": "Дата приёма не опубликована.",
+    "documents": ["Транскрипт AIU", "Сертификат английского", "Копия загранпаспорта", "Мотивационное письмо", "Резюме"],
+    "assumed": ["min_gpa", "min_english", "min_credits", "documents"], "terms_published": true, "note": null,
+    "source_url": "https://kaktus.media/doc/497789_stydentka_polychila_diplom_germanii_obychaias_v_my_ala_too.html"
+  },
+  {
+    "id": "bialystok", "title": "Двойной диплом с Bialystok University", "university": "Bialystok University",
+    "country": "Польша", "city": "Белосток", "format": "Двойной диплом",
+    "summary": "AIU называет вуз партнёром по двойному диплому. Направления и сроки в открытых источниках не указаны.",
+    "fields": [], "levels": ["college", "bachelor"], "min_year": null, "max_year": null,
+    "min_gpa": null, "min_english": null, "min_credits": null, "deadline": null,
+    "deadline_note": "Дата приёма не опубликована.",
+    "documents": ["Транскрипт AIU", "Сертификат английского", "Копия загранпаспорта"],
+    "assumed": ["documents"], "terms_published": false, "note": null,
+    "source_url": "https://kaktus.media/doc/481173_polychi_dva_diploma_obychaias_v_mejdynarodnom_yniversitete_ala_too.html"
+  },
+  {
+    "id": "wrexham", "title": "Меморандум с Wrexham Glyndŵr University", "university": "Wrexham Glyndŵr University",
+    "country": "Великобритания", "city": "Рексем", "format": "2+2",
+    "summary": "Меморандум предусматривает двойные программы 2+2 и обмен студентами. Условия набора не опубликованы.",
+    "fields": [], "levels": ["college", "bachelor"], "min_year": null, "max_year": 2,
+    "min_gpa": null, "min_english": null, "min_credits": 120, "deadline": null,
+    "deadline_note": "Дата приёма не опубликована.",
+    "documents": ["Транскрипт AIU", "Сертификат английского", "Копия загранпаспорта"],
+    "assumed": ["min_credits", "documents"], "terms_published": false, "note": null,
+    "source_url": "https://kaktus.media/doc/466747_memorandym_mejdynarodnogo_yniversiteta_ala_too_c_rekshem_glindyrskim_yniversitetom.html"
+  },
+  {
+    "id": "erasmus", "title": "Erasmus+ KA171, семестр в Европе", "university": "Европейские партнёры AIU, более 20 вузов",
+    "country": "Европа", "city": null, "format": "Erasmus+",
+    "summary": "Семестр в вузе-партнёре с ежемесячной стипендией. Вуз и направление зависят от конкурса.",
+    "fields": [], "levels": ["bachelor"], "min_year": 2, "max_year": 3,
+    "min_gpa": 75, "min_english": 5.5, "min_credits": null, "deadline": null,
+    "deadline_note": "Конкурс 2027 года пока не найден. В 2024 году документы принимали до 14 февраля.",
+    "documents": ["Онлайн-заявка", "Транскрипт AIU", "Копия загранпаспорта", "Сертификат английского"],
+    "assumed": ["min_english", "documents"], "terms_published": true,
+    "note": "75 баллов: общий порог AIU для программ обмена из студенческого справочника 2023/24.",
+    "source_url": "https://alatoo.edu.kg/international-relations-office/?p=1215"
+  },
+  {
+    "id": "bilateral", "title": "Двусторонний обмен на семестр", "university": "Вузы-партнёры AIU",
+    "country": "Разные страны", "city": null, "format": "Обмен на семестр",
+    "summary": "Обучение у партнёра бесплатное, проезд и проживание студент оплачивает сам. Так уезжают 50–70 студентов в год.",
+    "fields": [], "levels": ["bachelor"], "min_year": null, "max_year": null,
+    "min_gpa": 75, "min_english": 5.5, "min_credits": null, "deadline": null,
+    "deadline_note": "Дата нового набора не опубликована.",
+    "documents": ["Официальный транскрипт из Office of Student Affairs", "Копия загранпаспорта", "Сертификат английского", "Анкета Bilateral Student Mobility Programme"],
+    "assumed": ["min_english"], "terms_published": true,
+    "note": "Порог 75 взят из студенческого справочника AIU 2023/24.",
+    "source_url": "https://alatoo.edu.kg/international-relations-office/?p=20945"
+  },
+  {
+    "id": "ugrad", "title": "Global UGRAD", "university": "Вузы США по распределению",
+    "country": "США", "city": null, "format": "Грант",
+    "summary": "Один семестр в американском университете за счёт программы.",
+    "fields": [], "levels": ["bachelor"], "min_year": null, "max_year": 3,
+    "min_gpa": null, "min_english": 5.5, "min_credits": null, "deadline": "2027-01-11",
+    "deadline_note": "До 23:59 по времени Вашингтона, в Бишкеке это уже утро 12 января.",
+    "documents": ["Онлайн-заявка на портале Global UGRAD", "Эссе, написанные без ИИ", "Рекомендация от первого преподавателя", "Рекомендация от второго преподавателя", "Транскрипт AIU"],
+    "assumed": ["min_english"], "terms_published": true,
+    "note": "После осени 2027 должен оставаться хотя бы один семестр учёбы. Подать можно и без сертификата: TOEFL сдают финалисты.",
+    "certificate_optional": true,
+    "source_url": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/"
+  },
+  {
+    "id": "fulbright", "title": "Fulbright Foreign Student Program", "university": "Вузы США",
+    "country": "США", "city": null, "format": "Fulbright",
+    "summary": "Полностью оплаченная магистратура в США для выпускников вузов Кыргызстана.",
+    "fields": [], "levels": ["graduate"], "min_year": null, "max_year": null,
+    "min_gpa": null, "min_english": 6.5, "min_credits": null, "deadline": "2026-06-10",
+    "deadline_note": "Приём на 2027/28 закрыт. Прошлый набор открылся в апреле, следующий логично ждать весной 2027.",
+    "documents": ["Онлайн-заявка", "Диплом бакалавра и транскрипт", "Эссе", "Рекомендательные письма", "Сертификат TOEFL или IELTS"],
+    "assumed": ["min_english", "documents"], "terms_published": true,
+    "note": "После программы нужно вернуться в Кыргызстан минимум на два года.",
+    "source_url": "https://www.uni2study.com/articles/study-abroad-from-kyrgyzstan-official-scholarships"
+  },
+  {
+    "id": "hungary", "title": "Stipendium Hungaricum", "university": "Университеты Венгрии",
+    "country": "Венгрия", "city": null, "format": "Грант",
+    "summary": "200 мест для граждан Кыргызстана: 130 на бакалавриат, 50 на магистратуру, 20 на PhD.",
+    "fields": [], "levels": ["college", "bachelor", "graduate"], "min_year": null, "max_year": null,
+    "min_gpa": null, "min_english": 5.5, "min_credits": null, "deadline": "2027-01-14",
+    "deadline_note": "Есть сообщение о продлении до 1 февраля 2027. До подтверждения ориентируйтесь на 14 января.",
+    "documents": ["Онлайн-заявка", "Аттестат или диплом с приложением", "Мотивационное письмо", "Сертификат языка", "Копия загранпаспорта"],
+    "assumed": ["min_english", "documents"], "terms_published": true, "note": null,
+    "source_url": "https://open.kg/en/news/education-news/149096-kyrgyzstancam-vydelili-200-mest-dlja-besplatnogo-obuchenija-v-vuzah-vengrii-nachalsja-priem-dokumentov.html"
+  },
+  {
+    "id": "china", "title": "Стипендия правительства Китая", "university": "Университеты Китая",
+    "country": "Китай", "city": null, "format": "Грант",
+    "summary": "Обучение в Китае на 2027/28 год. Заявка подаётся на национальной платформе Кыргызстана и на китайском портале.",
+    "fields": [], "levels": ["college", "bachelor", "graduate"], "min_year": null, "max_year": null,
+    "min_gpa": null, "min_english": null, "min_credits": null, "deadline": "2027-01-20",
+    "deadline_note": null,
+    "documents": ["Заявка на национальной платформе", "Заявка на китайском портале", "Аттестат или диплом с приложением", "Копия загранпаспорта"],
+    "assumed": ["documents"], "terms_published": false,
+    "note": "Для бакалавриата нужен вступительный экзамен. Рекомендованные даты были 19–20 декабря 2026, уточните, можно ли сдать позже.",
+    "source_url": "https://world-today-journal.com/china-offers-9-scholarships-to-kyrgyz-citizens-for-2027-2028-academic-year/"
+  },
+  {
+    "id": "missouri", "title": "Соглашение с University of Missouri", "university": "University of Missouri",
+    "country": "США", "city": "Колумбия", "format": "Обмен на семестр",
+    "summary": "Соглашение о совместных исследованиях и обмене студентами. Условия набора не опубликованы.",
+    "fields": [], "levels": ["bachelor", "graduate"], "min_year": null, "max_year": null,
+    "min_gpa": null, "min_english": null, "min_credits": null, "deadline": null,
+    "deadline_note": "Дата приёма не опубликована.",
+    "documents": ["Транскрипт AIU", "Сертификат английского", "Копия загранпаспорта"],
+    "assumed": ["documents"], "terms_published": false, "note": null,
+    "source_url": "http://culturanomada.org/building-bridges-u-s-central-asia-academic-ties-strengthen-through-university-partnerships/"
+  },
+  {
+    "id": "daad", "title": "Стипендии DAAD", "university": "Университеты Германии",
+    "country": "Германия", "city": null, "format": "Грант",
+    "summary": "Международный офис AIU отправляет студентов по программам DAAD. Условия зависят от конкретной стипендии.",
+    "fields": [], "levels": ["bachelor", "graduate"], "min_year": null, "max_year": null,
+    "min_gpa": null, "min_english": null, "min_credits": null, "deadline": null,
+    "deadline_note": "Дата зависит от выбранной стипендии.",
+    "documents": ["Транскрипт AIU", "Мотивационное письмо", "Резюме", "Сертификат языка"],
+    "assumed": ["documents"], "terms_published": false, "note": null,
+    "source_url": "https://kaktus.media/doc/483135_yniversitet_ala_too_lider_po_mejdynarodnomy_sotrydnichestvy.html"
+  }
+]

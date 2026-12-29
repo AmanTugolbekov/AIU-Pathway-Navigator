@@ -1,0 +1,42 @@
+{
+  "programs": [
+    {"id": "cs", "name": "Computer Science", "total_credits": 240},
+    {"id": "se", "name": "Software Engineering", "total_credits": 240},
+    {"id": "mit", "name": "Management in Information Technology", "total_credits": 240},
+    {"id": "eco", "name": "Economics", "total_credits": 240}
+  ],
+  "majors": [
+    {"id": "col_software", "name": "Программное обеспечение ВТ и АС", "level": "college", "field": "it"},
+    {"id": "col_systems", "name": "Компьютерные системы", "level": "college", "field": "it"},
+    {"id": "col_accounting", "name": "Экономика и бухгалтерский учёт", "level": "college", "field": "economics"},
+    {"id": "col_marketing", "name": "Маркетинг", "level": "college", "field": "management"},
+    {"id": "col_design", "name": "Дизайн (компьютерный и графический)", "level": "college", "field": "design"},
+    {"id": "bac_cs", "name": "Computer Science", "level": "bachelor", "field": "it"},
+    {"id": "bac_se", "name": "Software Engineering", "level": "bachelor", "field": "it"},
+    {"id": "bac_cyber", "name": "Cybersecurity and Ethical Hacking", "level": "bachelor", "field": "it"},
+    {"id": "bac_mit", "name": "Management in Information Technology", "level": "bachelor", "field": "management"},
+    {"id": "bac_eco", "name": "Economics", "level": "bachelor", "field": "economics"},
+    {"id": "bac_ped", "name": "Педагогика", "level": "bachelor", "field": "pedagogy"},
+    {"id": "bac_other", "name": "Другая специальность", "level": "bachelor", "field": "other"}
+  ],
+  "courses": [
+    {"code": "COL-101", "name": "Математика", "credits": 6, "equivalents": {"cs": ["Calculus I", 6], "se": ["Calculus I", 6], "mit": ["Mathematics for Business", 5], "eco": ["Mathematics for Economists", 6]}},
+    {"code": "COL-102", "name": "Дискретная математика", "credits": 5, "equivalents": {"cs": ["Discrete Mathematics", 5], "se": ["Discrete Mathematics", 5]}},
+    {"code": "COL-103", "name": "Теория вероятностей и статистика", "credits": 5, "equivalents": {"cs": ["Probability and Statistics", 5], "se": ["Probability and Statistics", 5], "mit": ["Business Statistics", 5], "eco": ["Statistics for Economists", 5]}},
+    {"code": "COL-110", "name": "Английский язык I", "credits": 6, "equivalents": {"cs": ["Academic English I", 5], "se": ["Academic English I", 5], "mit": ["Academic English I", 5], "eco": ["Academic English I", 5]}},
+    {"code": "COL-111", "name": "Английский язык II", "credits": 6, "equivalents": {"cs": ["Academic English II", 5], "se": ["Academic English II", 5], "mit": ["Academic English II", 5], "eco": ["Academic English II", 5]}},
+    {"code": "COL-120", "name": "История Кыргызстана", "credits": 4, "equivalents": {"cs": ["History of Kyrgyzstan", 4], "se": ["History of Kyrgyzstan", 4], "mit": ["History of Kyrgyzstan", 4], "eco": ["History of Kyrgyzstan", 4]}},
+    {"code": "COL-121", "name": "Физическая культура", "credits": 3, "equivalents": {}},
+    {"code": "COL-201", "name": "Основы программирования", "credits": 6, "equivalents": {"cs": ["Introduction to Programming", 6], "se": ["Introduction to Programming", 6], "mit": ["Programming Basics", 5]}},
+    {"code": "COL-202", "name": "Объектно-ориентированное программирование", "credits": 6, "equivalents": {"cs": ["Object-Oriented Programming", 6], "se": ["Object-Oriented Programming", 6]}},
+    {"code": "COL-203", "name": "Базы данных", "credits": 5, "equivalents": {"cs": ["Database Systems", 5], "se": ["Database Systems", 5], "mit": ["Database Management", 5]}},
+    {"code": "COL-204", "name": "Веб-разработка", "credits": 5, "equivalents": {"cs": ["Web Programming (elective)", 4], "se": ["Web Development", 5], "mit": ["Web Technologies", 4]}},
+    {"code": "COL-205", "name": "Операционные системы", "credits": 5, "equivalents": {"cs": ["Operating Systems", 5], "se": ["Operating Systems", 5]}},
+    {"code": "COL-206", "name": "Компьютерные сети", "credits": 5, "equivalents": {"cs": ["Computer Networks", 5], "se": ["Computer Networks", 5], "mit": ["IT Infrastructure", 4]}},
+    {"code": "COL-207", "name": "Тестирование ПО", "credits": 4, "equivalents": {"se": ["Software Testing", 4]}},
+    {"code": "COL-301", "name": "Основы экономики", "credits": 5, "equivalents": {"mit": ["Introduction to Economics", 5], "eco": ["Microeconomics", 5]}},
+    {"code": "COL-302", "name": "Бухгалтерский учёт", "credits": 5, "equivalents": {"mit": ["Financial Accounting", 5], "eco": ["Financial Accounting", 5]}},
+    {"code": "COL-303", "name": "Маркетинг", "credits": 5, "equivalents": {"mit": ["Principles of Marketing", 5], "eco": ["Marketing (elective)", 4]}},
+    {"code": "COL-304", "name": "Менеджмент", "credits": 5, "equivalents": {"mit": ["Principles of Management", 5], "eco": ["Management (elective)", 4]}}
+  ]
+}

@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/golos-text';
+
+@theme {
+  --font-sans: 'Golos Text Variable', system-ui, sans-serif;
+  --color-lake: #0b4a7d;
+  --color-lake-deep: #08375e;
+  --color-mist: #e8f0f5;
+  --color-ink: #12293d;
+  --color-muted: #51687b;
+  --color-rule: #c9d7e1;
+  --color-sign: #ffc83d;
+  --color-fit: #0f7a4f;
+  --color-near: #9a5b00;
+  --color-no: #b3362c;
+}
+
+@layer base {
+  body { @apply bg-white font-sans text-ink antialiased; }
+  button, summary, select, label:has(input[type='checkbox']) { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-sign); outline-offset: 2px; box-shadow: 0 0 0 2px var(--color-ink); }
+}
+
+@layer components {
+  .field { @apply block min-h-12 w-full rounded-md border border-muted/60 bg-white px-3 py-2.5 text-base; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center rounded-md px-4 py-2.5 font-semibold transition-colors; }
+  .btn-main { @apply bg-lake text-white hover:bg-lake-deep; }
+  .btn-quiet { @apply border border-lake/40 text-lake hover:bg-mist; }
+}
+
+/* Линия заполняется при изменении кредитов: видно, насколько продвинулся студент. */
+.route-fill { transition: width 600ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
